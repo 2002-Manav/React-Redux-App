@@ -53,7 +53,7 @@ const ProductList = () => {
     <div>
       <header style={{ borderBottom: '1px solid var(--border)', backgroundColor: 'var(--surface)', padding: '1rem 0' }}>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <h1 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 600 }}>Product Dashboard</h1>
+          <h1 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 600 }}>Products Dashboard</h1>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
             <span style={{ color: 'var(--text-muted)', fontSize: '0.875rem' }}>
               {user ? `Hello, ${user.firstName}` : 'Guest'}
